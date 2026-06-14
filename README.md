@@ -1,2 +1,2 @@
-# gastosraportes
+# gastosreportes
 app para gastos
